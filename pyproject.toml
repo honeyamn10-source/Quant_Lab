@@ -33,7 +33,7 @@ ml = [
     "scikit-learn>=1.4",
     "statsmodels>=0.14",
     "arch>=6.0",
-    "optuna>=3.6",
+    "optuna>=5.1.0",
 ]
 # Experiment tracking
 tracking = ["mlflow>=3.18.0"]
