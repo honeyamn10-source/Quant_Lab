@@ -48,7 +48,7 @@ dev = [
     "hypothesis>=6.100",
     "ruff>=0.17.6",
     "mypy>=1.8",
-    "types-PyYAML>=6.0.4",
+    "types-PyYAML>=6.0.12.20261122",
     "build>=1.6.1",
     "scipy>=1.12",
 ]
